@@ -1,0 +1,39 @@
+BEYOND ROADS  /  A and B collection
+22 subjects • 2 separate PNG designs per subject • 44 images
+
+Use the suffix to select a design. A and B are alternatives, not consecutive frames.
+01  far_himalayan_mountains
+02  far_metropolitan_city
+03  far_snow_mountains
+04  far_rocky_canyon
+05  far_industrial_region
+06  far_tropical_hills
+07  plants_snowy_conifers
+08  plants_tropical_trees
+09  plants_wheat
+10  building_shops
+11  building_himalayan_house
+12  truck_highway_sheet
+13  truck_tipper_sheet
+14  truck_offroad_sheet
+15  cabin_highway
+16  gauge_faces
+17  cabin_offroad
+18  trailer_side_art
+19  dirt_splashes
+20  fx_rain_on_glass
+21  billboards
+22  fx_dust_smoke
+
+01–06  Distant backdrops, level camera. Fit to the route and check joins before repeating.
+07–09  Plant cutouts. Separate tree crowns before placing. Use alpha cut on field edges.
+10–11  Shop and house fronts for flat walls.
+12–15 and 17  Truck and cab design references. Check axles, dials and proportions against the game rig.
+16  Six gauge faces per sheet. Add needles and calibration in the game.
+18  Trailer side prints. Keep the lettering upright on both sides.
+19  Six dirt patches for vehicle decals.
+20  Rain highlights on black. Use luminance as a mask.
+21  Four wordless roadside posters per sheet. Crop the grey gutters.
+22  Six particle sprites on black. Dust above exhaust.
+
+Original generated artwork and precision-drawn instrumentation and livery. PNGs only. No HDR panoramas or game code.
